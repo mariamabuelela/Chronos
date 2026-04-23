@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHRONOS — Time Observatory</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Josefin+Sans:wght@100;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<main class="observatory">
+  <header>
+    <p class="eyebrow">— Time Observatory —</p>
+    <h1>Chron<span>os</span></h1>
+    <p class="subtitle">The Art of Measured Time</p>
+  </header>
+
+  <div class="clock-wrapper">
+    <div class="clock-canvas-wrap">
+      <canvas id="clockCanvas"></canvas>
+      <div class="digital-time">
+        <div class="digital-hms" id="digitalTime">00:00:00</div>
+        <div class="digital-ampm" id="digitalAmpm">—</div>
+      </div>
+      <div class="date-display">
+        <div class="date-day" id="dateDay">—</div>
+        <div class="date-full" id="dateFull">—</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider" style="margin-bottom:1rem">
+    <div class="divider-line"></div>
+    <div class="divider-diamond"></div>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="world-section">
+    <p class="section-label">World — Observatory</p>
+    <div class="cities-grid" id="citiesGrid"></div>
+  </div>
+
+  <footer>
+    <p>Chronos &nbsp;·&nbsp; A Living Instrument of Time &nbsp;·&nbsp; MMXXVI</p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
